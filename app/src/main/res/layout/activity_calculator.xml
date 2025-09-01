@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Calculator"
+    tools:layout_editor_absoluteX="0dp"
+    tools:layout_editor_absoluteY="67dp">
+
+
+    <EditText
+        android:id="@+id/number1_edit_text"
+        android:layout_width="111dp"
+        android:layout_height="37dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:text=" "
+        android:hint="Enter First Number"
+        tools:layout_editor_absoluteX="203dp"
+        tools:layout_editor_absoluteY="124dp" />
+
+    <EditText
+        android:id="@+id/number2_edit_text"
+        android:layout_width="111dp"
+        android:layout_height="37dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:text=" "
+        android:hint="Enter Second Number"
+        tools:layout_editor_absoluteX="88dp"
+        tools:layout_editor_absoluteY="124dp" />
+
+
+    <Button
+        android:id="@+id/divide_button"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:text="/"
+        android:textSize="20dp"
+        tools:layout_editor_absoluteX="210dp"
+        tools:layout_editor_absoluteY="338dp" />
+
+    <Button
+        android:id="@+id/multiply_button"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:text="*"
+        android:textSize="20dp"
+        tools:layout_editor_absoluteX="108dp"
+        tools:layout_editor_absoluteY="338dp" />
+
+    <Button
+        android:id="@+id/subtract_button"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:text="-"
+        android:textSize="20dp"
+        tools:layout_editor_absoluteX="210dp"
+        tools:layout_editor_absoluteY="251dp" />
+
+    <Button
+        android:id="@+id/add_button"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:text="+"
+        android:textSize="20dp"
+        tools:layout_editor_absoluteX="108dp"
+        tools:layout_editor_absoluteY="251dp" />
+
+
+    <TextView
+        android:id="@+id/result_text_view"
+        android:layout_width="335dp"
+        android:layout_height="54dp"
+        android:text="Result will be shown here"
+        android:textColor="#808080"
+        android:textSize="24sp"
+        tools:layout_editor_absoluteX="38dp"
+        tools:layout_editor_absoluteY="173dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
